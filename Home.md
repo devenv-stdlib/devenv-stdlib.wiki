@@ -18,7 +18,7 @@ Umbrella + children per Q19 (published 2026-12-11):
 | [#203](https://github.com/devenv-stdlib/devenv-stdlib/issues/203) | [[203. Core concepts]] *(umbrella)* |
 | [#215](https://github.com/devenv-stdlib/devenv-stdlib/issues/215) | [[215. Categories]] |
 | [#213](https://github.com/devenv-stdlib/devenv-stdlib/issues/213) | [[213. Public surface and versioning (2.0)]] |
-| [#216](https://github.com/devenv-stdlib/devenv-stdlib/issues/216) | [[216. Tool / version gates]] |
+| [#216](https://github.com/devenv-stdlib/devenv-stdlib/issues/216) | [[216. Tool - version gates|216. Tool / version gates]] |
 
 ## Other PRDs
 
