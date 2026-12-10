@@ -1,4 +1,4 @@
-# Plan: PRD #213
+# Plan: 213. Public surface and versioning (2.0)
 
 | Field | Value |
 | --- | --- |
