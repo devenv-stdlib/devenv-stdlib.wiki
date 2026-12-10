@@ -5,14 +5,25 @@ Product requirements, locked design notes, and execution plans for [devenv-stdli
 **Sources of truth (Project store):**
 - PRDs: Library `docs/prd-*.md` (prefer `docs/wiki-prd-*.md` when present)
 - Plans: `plans/prd-*.plan.md`
+- Core concepts index: `docs/meeting-203-wiki-and-issues.md`
 
 Publish or refresh Wiki pages after a PRD locks or a plan materially changes. Strip HTML instruction comments before push.
 
-## PRDs
+## Core concepts (Shape M megapack)
+
+Umbrella + children per Q19 (published 2026-12-11):
 
 | Issue | Wiki page |
 | --- | --- |
+| [#203](https://github.com/devenv-stdlib/devenv-stdlib/issues/203) | [[203. Core concepts]] *(umbrella)* |
+| [#215](https://github.com/devenv-stdlib/devenv-stdlib/issues/215) | [[215. Categories]] |
 | [#213](https://github.com/devenv-stdlib/devenv-stdlib/issues/213) | [[213. Public surface and versioning (2.0)]] |
+| [#216](https://github.com/devenv-stdlib/devenv-stdlib/issues/216) | [[216. Tool / version gates]] |
+
+## Other PRDs
+
+| Issue | Wiki page |
+| --- | --- |
 | [#214](https://github.com/devenv-stdlib/devenv-stdlib/issues/214) | [[214. Consumer entrypoints]] |
 
 ## Execution plans
