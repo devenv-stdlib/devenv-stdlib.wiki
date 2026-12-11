@@ -25,6 +25,7 @@ Umbrella + children per Q19 (published 2026-12-11):
 | Issue | Wiki page |
 | --- | --- |
 | [#214](https://github.com/devenv-stdlib/devenv-stdlib/issues/214) | [[214. Consumer entrypoints]] |
+| [#336](https://github.com/devenv-stdlib/devenv-stdlib/issues/336) | [[336. VCS agent stack]] |
 
 ## Execution plans
 
