@@ -11,7 +11,7 @@ Publish or refresh Wiki pages after a PRD locks or a plan materially changes. St
 
 ## Core concepts (Shape M megapack)
 
-Umbrella + children per Q19 (published 2026-12-11):
+Umbrella + children per Q19 (published 2026-12-11), then the slice PRDs (each page keeps its own status line):
 
 | Issue | Wiki page |
 | --- | --- |
@@ -19,6 +19,12 @@ Umbrella + children per Q19 (published 2026-12-11):
 | [#215](https://github.com/devenv-stdlib/devenv-stdlib/issues/215) | [[215. Categories]] |
 | [#213](https://github.com/devenv-stdlib/devenv-stdlib/issues/213) | [[213. Public surface and versioning (2.0)]] |
 | [#216](https://github.com/devenv-stdlib/devenv-stdlib/issues/216) | [[216. Tool - version gates]] *(Q19 title: `216. Tool / version gates`; `/` not usable in Wiki page names)* |
+| [#217](https://github.com/devenv-stdlib/devenv-stdlib/issues/217) | [[217. Tasks]] |
+| [#218](https://github.com/devenv-stdlib/devenv-stdlib/issues/218) | [[218. Preset]] |
+| [#220](https://github.com/devenv-stdlib/devenv-stdlib/issues/220) | [[220. Test harness]] |
+| [#221](https://github.com/devenv-stdlib/devenv-stdlib/issues/221) | [[221. Language]] |
+| [#222](https://github.com/devenv-stdlib/devenv-stdlib/issues/222) | [[222. Generated files]] |
+| [#223](https://github.com/devenv-stdlib/devenv-stdlib/issues/223) | [[223. CI support]] |
 
 ## Other PRDs
 
